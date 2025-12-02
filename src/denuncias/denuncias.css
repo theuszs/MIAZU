@@ -1,0 +1,132 @@
+.secao-denuncia {
+  background: linear-gradient(90deg, var(--soft), var(--muted));
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.secao-denuncia h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.secao-denuncia p {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.formulario-denuncia .cartao-formulario {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formulario-denuncia label {
+  font-weight: 600;
+  color: #333;
+}
+
+.formulario-denuncia input[type="text"],
+.formulario-denuncia textarea,
+.formulario-denuncia input[type="file"] {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: var(--font-family);
+}
+
+.formulario-denuncia textarea {
+  resize: none;
+  height: 160px;
+  overflow: auto;
+}
+
+.formulario-denuncia input[type="file"] {
+  background: linear-gradient(90deg, var(--soft), var(--muted));
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.formulario-denuncia input[type="file"]:hover {
+  background: linear-gradient(90deg, var(--soft), var(--muted));
+  background-color: #f1e6e5;
+}
+
+.formulario-denuncia button[type="submit"],
+.btn-excluir {
+  background: linear-gradient(90deg, var(--soft), var(--muted));
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.formulario-denuncia button[type="submit"]:hover,
+.btn-excluir:hover {
+  background: linear-gradient(90deg, var(--soft), var(--muted));
+  transform: scale(1.03);
+}
+
+.secao-lista-denuncias {
+  margin-top: 40px;
+}
+
+.lista-denuncias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.cartao-denuncia {
+  width: 250px;
+  height: 400px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cartao-denuncia img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.cartao-denuncia .info-denuncia {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cartao-denuncia h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  color: #B96D60;
+}
+
+.cartao-denuncia p {
+  margin: 6px 0;
+  font-size: 0.85rem;
+  color: #444;
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Miazu — Início</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Miazu - ir para a página inicial">
+        <img src="src/images/logo 3.png" alt="Logo Miazu" />
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="src/pet.html">Animais disponíveis</a></li>
+          <li><a href="src/cadastro.html">Cadastro de animais</a></li>
+          <li><a href="src/denuncias.html">Denúncias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Miazu</h1>
+      <p>Conectando adotantes, doadores e protetores. Um espaço acolhedor para quem cuida dos animais.</p>
+      <a class="btn primary" href="src/cadastro.html">Cadastre um animal</a>
+    </section>
+
+    <section class="about">
+      <h2>Sobre nós</h2>
+      <p>A Miazu facilita adoções, cadastro de animais e recebe denúncias anônimas e seguras de maus-tratos.</p>
+    </section>
+
+    <section class="carousel" aria-label="Carrossel de pets">
+      <h2>Conheça alguns pets</h2>
+      <div class="carousel-wrap">
+        <button class="carousel-btn prev" id="prevBtn" type="button">&lt;</button>
+        <div class="carousel-frame">
+          <ul class="carousel-list" id="carouselList"></ul>
+        </div>
+        <button class="carousel-btn next" id="nextBtn" type="button">&gt;</button>
+      </div>
+      <p class="carousel-note">Use as setas para navegar</p>
+    </section>
+
+    <section class="contact">
+      <h2>Contato</h2>
+      <p>Para parcerias e suporte: <a href="contato.miazu@gmail.com">contato.miazu@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Miazu — Plataforma de adoção e apoio</p>
+    <p>Redes: <a href="#">Instagram</a> • <a href="#">Facebook</a></p>
+  </footer>
+
+  <script src="src/app.js"></script>
+</body>
+</html>

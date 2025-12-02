@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Miazu — Cadastro de Animais</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="cadastro.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo" aria-label="Miazu - ir para a página inicial">
+        <img src="images/logo 3.png" alt="Logo Miazu" />
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="pet.html">Animais disponíveis</a></li>
+          <li><a href="cadastro.html" class="active">Cadastro de animais</a></li>
+          <li><a href="denuncias/denuncias.html">Denúncias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="secao-cadastro">
+      <h1>Cadastro de Animal</h1>
+      <p>Preencha os campos abaixo para registrar um novo animal.</p>
+      <form id="pet-form" class="formulario-cadastro" novalidate>
+        <div class="cartao-formulario">
+          <label for="pet-photo">Foto do animal</label>
+          <input id="pet-photo" name="pet-photo" type="file" accept="image/*" />
+
+          <label for="pet-name">Nome *</label>
+          <input id="pet-name" name="pet-name" type="text" required />
+
+          <label for="pet-gender">Gênero *</label>
+          <select id="pet-gender" name="pet-gender" required>
+            <option value="">Selecione</option>
+            <option value="Macho">Macho</option>
+            <option value="Fêmea">Fêmea</option>
+            <option value="Não informado">Não informado</option>
+          </select>
+
+          <label for="pet-age">Idade</label>
+          <input id="pet-age" name="pet-age" type="text" placeholder="Ex: 2 anos" />
+
+          <label for="pet-short">Descrição curta *</label>
+          <input id="pet-short" name="pet-short" type="text" maxlength="120" required />
+
+          <label for="pet-desc">Descrição completa</label>
+          <textarea id="pet-desc" name="pet-desc" rows="4"></textarea>
+
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="secao-lista-pets">
+      <h2>Pets cadastrados</h2>
+      <div id="pet-list" class="lista-pets"></div>
+    </section>
+  </main>
+
+  <script src="cadastro.js"></script>
+</body>
+</html>

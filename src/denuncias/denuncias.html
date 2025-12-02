@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miazu — Denúncias</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="denuncias.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../index.html" class="logo" aria-label="Miazu - ir para a página inicial">
+        <img src="../images/logo 3.png" alt="Logo Miazu" />
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../../index.html">Início</a></li>
+          <li><a href="../pet.html">Animais disponíveis</a></li>
+          <li><a href="../cadastro.html">Cadastro de animais</a></li>
+          <li><a href="denuncias.html" class="active">Denúncias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Seção de cadastro -->
+    <section class="secao-denuncia">
+      <h1>Cadastre uma denúncia</h1>
+      <p>Preencha os campos abaixo para registrar sua denúncia.</p>
+      <form id="form-denuncia" class="formulario-denuncia">
+        <div class="cartao-formulario">
+          <label for="titulo">Título</label>
+          <input type="text" id="titulo" required>
+
+          <label for="local">Local</label>
+          <input type="text" id="local" required>
+
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" required></textarea>
+
+          <label for="imagem">Imagem</label>
+          <input type="file" id="imagem" accept="image/*">
+
+          <button type="submit">Cadastrar denúncia</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Seção de lista -->
+    <section class="secao-lista-denuncias">
+      <h2>Suas denúncias</h2>
+      <div id="lista-denuncias" class="lista-denuncias"></div>
+    </section>
+  </main>
+
+  <script src="denuncias.js"></script>
+</body>
+</html>
